@@ -1,2 +1,2 @@
 # mtd_db_jun26
-This repo has been created for 1 week training programm to attend placement interviews.
+This repo has been created database for 1 week training programm it helps to attend placement interviews.
